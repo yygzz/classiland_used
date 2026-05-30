@@ -1,0 +1,8 @@
+id: duty-roster
+name: 值日排班表
+apiVersion: 2.0.0.0
+description: 五组轮换值日排班组件，支持"周五tip"轮换规则
+entranceAssembly: "DutyRoster.dll"
+url: https://github.com/ClassIsland/ClassIsland
+author: ClassIsland Community
+version: 1.0.0.0

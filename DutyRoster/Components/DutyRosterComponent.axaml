@@ -1,0 +1,144 @@
+<ci:ComponentBase
+    x:Class="DutyRoster.Components.DutyRosterComponent"
+    x:TypeArguments="DutyRoster.Models.DutyRosterSettings"
+    xmlns="https://github.com/avaloniaui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:ci="http://classisland.tech/schemas/xaml/core">
+
+  <Border Background="#1AFFFFFF"
+          CornerRadius="8"
+          Padding="12"
+          Margin="4">
+    <StackPanel Spacing="6">
+      <TextBlock Text="值日排班表"
+                 FontSize="16"
+                 FontWeight="Bold"
+                 HorizontalAlignment="Center" />
+
+      <Border Background="#0DFFFFFF"
+              CornerRadius="4"
+              Padding="6">
+        <StackPanel Spacing="4">
+          <StackPanel Orientation="Horizontal"
+                      HorizontalAlignment="Center">
+            <TextBlock Text="第 "
+                       FontSize="13" />
+            <TextBlock x:Name="WeekNumberText"
+                       Text="1"
+                       FontSize="14"
+                       FontWeight="Bold"
+                       Foreground="#FFD700" />
+            <TextBlock Text=" 周"
+                       FontSize="13" />
+          </StackPanel>
+
+          <Grid ColumnDefinitions="*,*,*,*,*"
+                RowDefinitions="Auto,Auto">
+            <TextBlock Grid.Row="0"
+                       Grid.Column="0"
+                       Text="周一"
+                       HorizontalAlignment="Center"
+                       FontSize="11"
+                       Foreground="#AAAAAA" />
+            <TextBlock Grid.Row="0"
+                       Grid.Column="1"
+                       Text="周二"
+                       HorizontalAlignment="Center"
+                       FontSize="11"
+                       Foreground="#AAAAAA" />
+            <TextBlock Grid.Row="0"
+                       Grid.Column="2"
+                       Text="周三"
+                       HorizontalAlignment="Center"
+                       FontSize="11"
+                       Foreground="#AAAAAA" />
+            <TextBlock Grid.Row="0"
+                       Grid.Column="3"
+                       Text="周四"
+                       HorizontalAlignment="Center"
+                       FontSize="11"
+                       Foreground="#AAAAAA" />
+            <TextBlock Grid.Row="0"
+                       Grid.Column="4"
+                       Text="周五"
+                       HorizontalAlignment="Center"
+                       FontSize="11"
+                       Foreground="#AAAAAA" />
+
+            <Border Grid.Row="1"
+                    Grid.Column="0"
+                    x:Name="MonCell"
+                    CornerRadius="6"
+                    Padding="4"
+                    Margin="2"
+                    Background="#20FFFFFF">
+              <TextBlock x:Name="MonText"
+                         Text="1"
+                         FontSize="22"
+                         FontWeight="Bold"
+                         HorizontalAlignment="Center"
+                         VerticalAlignment="Center" />
+            </Border>
+            <Border Grid.Row="1"
+                    Grid.Column="1"
+                    x:Name="TueCell"
+                    CornerRadius="6"
+                    Padding="4"
+                    Margin="2"
+                    Background="#20FFFFFF">
+              <TextBlock x:Name="TueText"
+                         Text="2"
+                         FontSize="22"
+                         FontWeight="Bold"
+                         HorizontalAlignment="Center"
+                         VerticalAlignment="Center" />
+            </Border>
+            <Border Grid.Row="1"
+                    Grid.Column="2"
+                    x:Name="WedCell"
+                    CornerRadius="6"
+                    Padding="4"
+                    Margin="2"
+                    Background="#20FFFFFF">
+              <TextBlock x:Name="WedText"
+                         Text="3"
+                         FontSize="22"
+                         FontWeight="Bold"
+                         HorizontalAlignment="Center"
+                         VerticalAlignment="Center" />
+            </Border>
+            <Border Grid.Row="1"
+                    Grid.Column="3"
+                    x:Name="ThuCell"
+                    CornerRadius="6"
+                    Padding="4"
+                    Margin="2"
+                    Background="#20FFFFFF">
+              <TextBlock x:Name="ThuText"
+                         Text="4"
+                         FontSize="22"
+                         FontWeight="Bold"
+                         HorizontalAlignment="Center"
+                         VerticalAlignment="Center" />
+            </Border>
+            <Border Grid.Row="1"
+                    Grid.Column="4"
+                    x:Name="FriCell"
+                    CornerRadius="6"
+                    Padding="4"
+                    Margin="2"
+                    Background="#20FFFFFF">
+              <TextBlock x:Name="FriText"
+                         Text="5"
+                         FontSize="22"
+                         FontWeight="Bold"
+                         HorizontalAlignment="Center"
+                         VerticalAlignment="Center" />
+            </Border>
+          </Grid>
+        </StackPanel>
+      </Border>
+    </StackPanel>
+  </Border>
+
+</ci:ComponentBase>
